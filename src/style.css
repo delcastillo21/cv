@@ -1,0 +1,119 @@
+/* Reset básico */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* Estilo general */
+body{
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background:#ffffff;
+    color:#000000;
+    line-height:1.6;
+}
+
+/* Header */
+header{
+    text-align:center;
+    padding:60px 20px;
+    border-bottom:2px solid black;
+}
+
+header h1{
+    font-size:42px;
+    letter-spacing:2px;
+}
+
+header p{
+    margin-top:10px;
+    font-size:18px;
+    color:#333;
+}
+
+/* Navegación */
+nav{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    padding:15px;
+    border-bottom:1px solid black;
+}
+
+nav a{
+    text-decoration:none;
+    color:black;
+    font-weight:600;
+    position:relative;
+}
+
+/* Línea animada al pasar el mouse */
+nav a::after{
+    content:"";
+    position:absolute;
+    width:0;
+    height:2px;
+    background:black;
+    left:0;
+    bottom:-5px;
+    transition:0.3s;
+}
+
+nav a:hover::after{
+    width:100%;
+}
+
+/* Secciones */
+section{
+    max-width:900px;
+    margin:40px auto;
+    padding:30px;
+    border:1px solid black;
+    border-radius:8px;
+}
+
+/* Títulos */
+h2{
+    margin-bottom:20px;
+    font-size:24px;
+    border-bottom:2px solid black;
+    display:inline-block;
+    padding-bottom:5px;
+}
+
+/* Listas */
+ul{
+    margin-left:20px;
+}
+
+li{
+    margin-bottom:10px;
+}
+
+/* Botón */
+button{
+    margin-top:15px;
+    padding:12px 25px;
+    background:black;
+    color:white;
+    border:none;
+    cursor:pointer;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+/* Efecto hover */
+button:hover{
+    background:white;
+    color:black;
+    border:2px solid black;
+}
+
+/* Footer */
+footer{
+    text-align:center;
+    padding:20px;
+    border-top:2px solid black;
+    margin-top:40px;
+    font-size:14px;
+}
